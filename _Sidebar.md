@@ -24,8 +24,8 @@
 </div>
 
 # 📜 Menu / To Do
-## [I] - [Install HacKingPro On the System]()
-## [p] - [Planning and Scoping]()
+## I - [Install HacKingPro On the System]()
+## P - [Planning and Scoping]()
 - [x] [Asking for Target IP:]()
 - [x] [Asking for Target Name:]()
 - [x] [Asking for Target Phone:]()
