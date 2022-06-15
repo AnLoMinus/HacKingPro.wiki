@@ -1,4 +1,4 @@
-# PassWord Cracking
+# 05 - Hassword Hacking
 ## Hydra Commands
 ```shell 
 hydra -l user -P passlist.txt ftp://MACHINE_IP
